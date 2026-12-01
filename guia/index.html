@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ata — notas de reunião local-first em português, inglês e espanhol</title>
-<meta name="description" content="Ata: grave reuniões em duas faixas, transcreva na sua máquina (GPU ou CPU) em português, inglês ou espanhol e receba a ata com cada fala por pessoa, resumo, busca, MCP e modo ao vivo. Código aberto do ARCKHé AI.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/ata/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/ata/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/ata/guia/es/">
+<meta name="description" content="Ata: grave reuniões em duas faixas, transcreva na sua máquina (GPU ou CPU) em português, inglês ou espanhol e receba a ata com cada fala por pessoa, resumo, busca, MCP e modo ao vivo. Código aberto do ARCKHÉ AI.">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ata/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ata/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ata/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -82,7 +83,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -105,9 +106,9 @@
   <a class="brand" href="#top"><span class="emoji">📝</span> Ata</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="arckhe" href="https://linnoff88-dev.github.io" target="_blank" rel="noopener">ARCKHé AI.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ata" target="_blank" rel="noopener">ARCKHÉ AI.CLUB</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://arckhe.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ata" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">O que é</a>
@@ -118,7 +119,7 @@
     <a class="sec" href="#roadmap">Estado</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/ata" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ata" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -131,18 +132,18 @@
       <p class="lead">O Ata grava a call em duas faixas (o que você ouve e o que você fala), transcreve na sua máquina com GPU ou CPU e entrega a nota com cada fala por pessoa, resumo, decisões e ações. Sem bot na call, sem conta, sem API paga.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/ata" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-ata" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Ata: sua reunião vira ata"></figure>
+    <figure><img src="../capa/capa.png" alt="Ata: sua reunião vira ata"></figure>
   </div>
 </header>
 
 <section id="oque"><div class="wrap">
   <span class="chip">O que é</span>
   <h2>Um notetaker de reuniões que fala português e respeita sua privacidade</h2>
-  <p class="sub">Projeto aberto do ARCKHé AI (MIT), inspirado nas ideias do CrunchLog, de Christian Landsteiner. é uma implementação independente: nenhuma linha de código dele foi usada. A diferença está em português, inglês e espanhol de primeira classe, Linux como plataforma principal, uso da GPU, resumo local e modo ao vivo sem serviço pago.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Recursos do Ata: duas faixas, português, inglês e espanhol, GPU ou CPU, resumo local, busca e MCP, modo ao vivo" loading="lazy" style="width:100%;display:block"></figure>
+  <p class="sub">Projeto aberto do ARCKHÉ AI (MIT), inspirado nas ideias do CrunchLog, de Christian Landsteiner. é uma implementação independente: nenhuma linha de código dele foi usada. A diferença está em português, inglês e espanhol de primeira classe, Linux como plataforma principal, uso da GPU, resumo local e modo ao vivo sem serviço pago.</p>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Recursos do Ata: duas faixas, português, inglês e espanhol, GPU ou CPU, resumo local, busca e MCP, modo ao vivo" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🎧 Duas faixas, "o microfone é você"</h3><p>A saída de som (Meet, Zoom, Teams) e o microfone são gravados separados. Tudo o que vem do microfone é "Eu"; o gate tira o eco da caixa de som e a separação de falantes só atua do outro lado.</p></div>
     <div class="card"><h3>🇧🇷 Português, inglês e espanhol</h3><p>Motor, limpeza de vícios de fala ("né", "tipo"; "um", "uh"; "este", "o sea"), nota, resumo, demo e preparação mudam com o idioma da reunião. Rótulos: Eu / Pessoa 2, Me / Speaker 2, Yo / Persona 2.</p></div>
@@ -153,7 +154,7 @@
 <section id="fluxo"><div class="wrap">
   <span class="chip">Como funciona</span>
   <h2>Da tecla à ata, num caminho só</h2>
-  <p class="sub">Cada reunião vira uma pasta (o bundle <code>ata/1</code>) com far.wav, mic.wav e meta.json. Tudo o que vem depois (palavras, falas, resumo, nota, índice) é derivado e pode ser refeito.</p>
+  <p class="sub">Cada reunião vira uma pasta (o bundle <code>arckhe-ata/1</code>) com far.wav, mic.wav e meta.json. Tudo o que vem depois (palavras, falas, resumo, nota, índice) é derivado e pode ser refeito.</p>
   <div class="flow">
     <span>ata toggle</span><span class="arr">→</span>
     <span>far.wav + mic.wav</span><span class="arr">→</span>
@@ -194,7 +195,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Instale</h3>
     <p>Os extras trazem o MCP, o modo ao vivo e o motor de CPU. Use <code>".[all]"</code> para tudo, inclusive a captura no Windows.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/ata</span> && <span class="k">cd</span> ata
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-ata</span> && <span class="k">cd</span> ata
 <span class="k">uv tool install</span> --python 3.12 <span class="s">".[mcp,live,onnx]"</span>
 <span class="k">ata</span> --version          <span class="c"># ata 0.1.0</span></pre>
   </div></div>
@@ -203,7 +204,7 @@
     <h3>Configure</h3>
     <p>Idioma padrão, pastas e quem faz o resumo. Escolher <code>claude</code> ou <code>codex</code> liga o nível de privacidade 1 e avisa que o texto sai da máquina.</p>
 <pre><span class="k">ata setup</span> --lang pt-BR --summary ollama
-<span class="c"># pastas padrão: ~/Ata/gravacoes e ~/Ata/notas · config: ~/.config/ata/config.toml</span></pre>
+<span class="c"># pastas padrão: ~/Ata/gravacoes e ~/Ata/notas · config: ~/.config/arckhe-ata/config.toml</span></pre>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
@@ -322,7 +323,7 @@
   <p class="sub">Transparência sobre a versão 0.1.0.</p>
   <div class="phase"><div class="tag">Pronto</div><div class="d"><strong>Todas as fases implementadas</strong><span>Gravação nos 3 sistemas, pipeline, nota trilíngue, resumo, busca, perguntas, pauta, ações, vozes, conexões, MCP, dashboard, modo ao vivo, demo, doctor e bench. Mais de 450 testes automáticos, sem rede e sem modelos.</span></div></div>
   <div class="phase"><div class="tag">Testado</div><div class="d"><strong>Gravação real no Linux</strong><span>Captura pelo PipeWire testada de verdade num DGX Spark (GB10, ARM64).</span></div></div>
-  <div class="phase"><div class="tag">A medir</div><div class="d"><strong>Motores reais</strong><span>NeMo-Speech.cpp, onnx e Ollama estão implementados mas ainda não foram medidos nesta versão. O formato da API do NeMo-Speech.cpp segue o que está documentado em src/ata/engines/nemo.py, e os hashes dos downloads ainda não estão fixados (por isso o --allow-unverified).</span></div></div>
+  <div class="phase"><div class="tag">A medir</div><div class="d"><strong>Motores reais</strong><span>NeMo-Speech.cpp, onnx e Ollama estão implementados mas ainda não foram medidos nesta versão. O formato da API do NeMo-Speech.cpp segue o que está documentado em src/arckhe-ata/engines/nemo.py, e os hashes dos downloads ainda não estão fixados (por isso o --allow-unverified).</span></div></div>
   <div class="phase"><div class="tag">A testar</div><div class="d"><strong>Windows e macOS</strong><span>A captura no Windows está implementada; o helper do macOS vem como código-fonte Swift, ainda não compilado.</span></div></div>
   <div class="phase"><div class="tag">Nível 0</div><div class="d"><strong>Privacidade padrão: nada sai da máquina</strong><span>Transcrição, resumo pelo Ollama, busca e modo ao vivo são todos locais. O nível 1 (Claude ou Codex pela assinatura) envia só texto, com as ferramentas desligadas. Logs nunca contêm texto de reunião. ata privacy &lt;reunião&gt; mostra quem tocou cada gravação.</span></div></div>
 </div></section>
@@ -330,9 +331,9 @@
 <footer>
   <div class="wrap">
     <div class="pill">Python 3.12 · uv</div><div class="pill">NeMo-Speech.cpp · Parakeet · Nemotron</div><div class="pill">onnx-asr · sherpa-onnx</div><div class="pill">Ollama</div><div class="pill">SQLite FTS5</div><div class="pill">MCP</div>
-    <p style="margin-top:18px">Ata · MIT · inspirado nas ideias do CrunchLog (Christian Landsteiner) · implementação independente do ARCKHé AI ·
-      <a href="https://github.com/linnoff88-dev/ata">linnoff88-dev/ata</a> ·
-      <a href="https://linnoff88-dev.github.io">ARCKHé AI.CLUB</a></p>
+    <p style="margin-top:18px">Ata · MIT · inspirado nas ideias do CrunchLog (Christian Landsteiner) · implementação independente do ARCKHÉ AI ·
+      <a href="https://github.com/linnoff88-dev/arckhe-ata">linnoff88-dev/ata</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-ata">ARCKHÉ AI.CLUB</a></p>
   </div>
 </footer>
 

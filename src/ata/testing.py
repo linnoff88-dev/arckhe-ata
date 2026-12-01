@@ -42,7 +42,7 @@ def _tone(seconds: float, freqs: tuple[float, float], amp: float = 0.25) -> np.n
 def synth_meeting(out_root: Path, lines: list[Line], *, title: str = "teste", language: str = "pt-BR",
                   bleed_db: float | None = -18.0, gap: float = 0.5, words_per_second: float = 2.5,
                   started: datetime | None = None, mic_offset: float = 0.0) -> Path:
-    """Escreve um bundle ata/1 completo (far.wav, mic.wav, meta.json + fixtures fake) e devolve a pasta."""
+    """Escreve um bundle arckhe-ata/1 completo (far.wav, mic.wav, meta.json + fixtures fake) e devolve a pasta."""
     started = started or datetime.now().astimezone()
     bdir = bundle.new_bundle_dir(out_root, started, title)
     t = 1.0

@@ -17,7 +17,7 @@
 - [ ] teste MCP por stdio → `tools/list` com ≥ 18 ferramentas `ata_*`
 - [ ] dashboard em porta livre → `GET /` 200 e `GET /api/meetings` JSON
 - [ ] `ata search` e `ata ask` sobre 3 reuniões de fixture devolvem trecho com `[reunião, mm:ss]`
-- [ ] gravação Linux real: `ata start` + `pw-play` + `ata stop --no-process` → bundle com `far.wav` não-silencioso e `meta.json` `ata/1` válido
+- [ ] gravação Linux real: `ata start` + `pw-play` + `ata stop --no-process` → bundle com `far.wav` não-silencioso e `meta.json` `arckhe-ata/1` válido
 
 **Regressão**
 - [ ] CrunchLog instalado intacto: `crunchlog --version` → `2.0.0a1`
@@ -25,7 +25,7 @@
 
 **Limite**
 - [ ] `grep -rniE "assemblyai|api\.openai\.com|api\.anthropic\.com|openrouter|groq" src/` → vazio
-- [ ] `grep -rln "crunchlog" src/ata` → só `src/ata/compat/crunchlog.py`
+- [ ] `grep -rln "crunchlog" src/ata` → só `src/arckhe-ata/compat/crunchlog.py`
 - [ ] nenhum arquivo de `_fonte/` lido pelos implementadores (clean-room; prompts dos subagentes proíbem)
 - [ ] `git ls-files | grep -iE "\.wav|\.onnx|\.zip"` → só fixtures pequenas (< 200 KB)
 

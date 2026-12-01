@@ -79,9 +79,9 @@ def resolve_language(meta: BundleMeta, config: Config, requested: str | None) ->
 # ---- compat -------------------------------------------------------------------------------------------------
 
 def migrate_compat(bundle_dir: Path, config: Config, meta: BundleMeta | None = None) -> Path:
-    """Copia um bundle de outro formato (ex.: crunchlog/2) para um bundle ata/1 novo em ``paths.recordings``.
+    """Copia um bundle de outro formato (ex.: crunchlog/2) para um bundle arckhe-ata/1 novo em ``paths.recordings``.
 
-    O original nunca é tocado. Se o destino já existe como ata/1, reaproveita."""
+    O original nunca é tocado. Se o destino já existe como arckhe-ata/1, reaproveita."""
     meta = meta or bundle.read_meta(bundle_dir)
     root = config.recordings
     root.mkdir(parents=True, exist_ok=True)

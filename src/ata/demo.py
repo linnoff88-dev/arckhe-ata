@@ -77,7 +77,7 @@ def _piper(binary: str, voice: Path, text: str, out: Path) -> np.ndarray:
 
 def tts_meeting(config: Config, lines: list[Line], language: str, title: str, voices: list[Path],
                 piper: str, started: datetime | None = None) -> Path:
-    """Bundle ata/1 com fala sintetizada pelo Piper (far = A/B, mic = Eu + vazamento)."""
+    """Bundle arckhe-ata/1 com fala sintetizada pelo Piper (far = A/B, mic = Eu + vazamento)."""
     started = started or datetime.now().astimezone()
     by_who = {"Eu": voices[0], "A": voices[1], "B": voices[2]}
     clips: list[tuple[str, float, np.ndarray, str]] = []

@@ -6,7 +6,7 @@ validador próprio (subconjunto de JSON Schema). Saída inválida ganha UMA nova
 provedor nunca derruba o pipeline: loga só o tipo da exceção e devolve ``None``.
 
 Modelos por tipo de reunião: ``<dir da config>/templates/<nome>.md`` (do usuário) vencem os padrões do pacote
-(``ata/knowledge/templates/{geral,standup,vendas,entrevista}.md``). Cada arquivo tem seções ``## pt-BR``,
+(``arckhe-ata/knowledge/templates/{geral,standup,vendas,entrevista}.md``). Cada arquivo tem seções ``## pt-BR``,
 ``## en`` e ``## es``; usa-se a seção do idioma da reunião (ou o arquivo inteiro se não houver seções).
 """
 

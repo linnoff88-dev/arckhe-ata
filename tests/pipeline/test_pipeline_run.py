@@ -186,7 +186,7 @@ def test_compat_bundle_is_migrated_not_modified(tmp_path, config):
     note = run.process_bundle(src, config, summarize=False)
     assert sorted(p.name for p in src.iterdir()) == before
     dest = config.recordings / m.name
-    assert bundle.read_meta(dest).source_schema == "ata/1" and (dest / "note.md").is_file()
+    assert bundle.read_meta(dest).source_schema == "arckhe-ata/1" and (dest / "note.md").is_file()
     assert note.read_text().count("tags: [meeting]") == 1   # CrunchLog = inglês
 
 
@@ -248,7 +248,7 @@ def test_unprocessed_rerender_errors(meeting, config):
 
 
 def test_words_fixture_untouched(meeting, config):
-    """o pipeline não reescreve as fixtures nem o áudio do bundle ata/1 saudável."""
+    """o pipeline não reescreve as fixtures nem o áudio do bundle arckhe-ata/1 saudável."""
     before = (meeting / "far.wav").read_bytes()
     run.process_bundle(meeting, config, summarize=False)
     assert (meeting / "far.wav").read_bytes() == before

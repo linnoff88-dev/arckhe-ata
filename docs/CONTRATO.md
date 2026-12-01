@@ -2,13 +2,13 @@
 
 Fonte de verdade para quem implementa qualquer módulo. Mudou o contrato, mude este arquivo no mesmo commit.
 
-## 1. Bundle `ata/1` (uma pasta por reunião)
+## 1. Bundle `arckhe-ata/1` (uma pasta por reunião)
 
 ```
 <recordings>/AAAA-MM-DD-HHMM[-slug]/
   far.wav            16 kHz mono PCM16 — o que a máquina toca (as outras pessoas)
   mic.wav            16 kHz mono PCM16 — o microfone (você)
-  meta.json          BundleMeta (schema "ata/1"), escrito pelo gravador ou pelo import
+  meta.json          BundleMeta (schema "arckhe-ata/1"), escrito pelo gravador ou pelo import
   STOP               existência pede ao gravador para parar
   recorder.log       log do gravador (sem texto de reunião)
   -- derivados (todos recriáveis a partir do áudio + meta) --
@@ -28,7 +28,7 @@ Fonte de verdade para quem implementa qualquer módulo. Mudou o contrato, mude e
 
 ```json
 {
-  "schema": "ata/1",
+  "schema": "arckhe-ata/1",
   "name": "2026-10-05-1642-demo",
   "slug": "demo",
   "title": "Demo",
@@ -50,13 +50,13 @@ Fonte de verdade para quem implementa qualquer módulo. Mudou o contrato, mude e
 ```
 
 Regras:
-- `schema` precisa ser `"ata/1"`; o leitor de compatibilidade (`ata.compat.crunchlog`) converte bundles `bundle_version: 2` do CrunchLog para `BundleMeta` em memória (nunca reescreve o meta original).
+- `schema` precisa ser `"arckhe-ata/1"`; o leitor de compatibilidade (`ata.compat.crunchlog`) converte bundles `bundle_version: 2` do CrunchLog para `BundleMeta` em memória (nunca reescreve o meta original).
 - **Relógio do bundle** começa em `min(start_epoch)` das faixas presentes. `track_offsets()` dá o deslocamento de cada faixa. Os motores devolvem tempo do ARQUIVO; só `pipeline.run` soma o offset (um único ponto).
 - `start_measured=false` quando o início foi estimado (ex.: `pw-record`): vira o motivo `start_unmeasured` no relatório.
 - `damage_reasons` usa vocabulário fechado: `far_missing`, `mic_missing`, `far_silent`, `mic_silent`, `start_unmeasured`, `length_drift`, `start_separation`, `recorder_killed`, `dropped_frames`.
 - Escrita do meta é atômica (tmp + replace). Leitura é estrita: tipo errado = `BundleError` com o caminho do campo.
 
-## 2. Tipos (src/ata/types.py)
+## 2. Tipos (src/arckhe-ata/types.py)
 
 - `Word(text, start, end, confidence=None)` — segundos.
 - `Span(start, end, speaker)` — `speaker` é rótulo do diarizador (`"S0"`, `"S1"`...).
@@ -65,7 +65,7 @@ Regras:
 
 Rótulos por idioma (`ata.i18n`): eu = `Eu` / `Me` / `Yo`; outros = `Pessoa N` / `Speaker N` / `Persona N`, N começa em 2.
 
-## 3. Protocolos de motor (src/ata/engines/base.py)
+## 3. Protocolos de motor (src/arckhe-ata/engines/base.py)
 
 ```python
 class AsrEngine(Protocol):
@@ -111,7 +111,7 @@ Implementações registradas por nome em `ata.engines.registry`:
 }
 ```
 
-## 5. Configuração (`~/.config/ata/config.toml`, ou `$ATA_CONFIG`, ou `--config`)
+## 5. Configuração (`~/.config/arckhe-ata/config.toml`, ou `$ATA_CONFIG`, ou `--config`)
 
 Seções: `[paths] recordings notes models cache`, `[language] default`, `[asr] pt-BR en es` (ref `motor:modelo`),
 `[diarization] engine max_speakers mic_speakers`, `[gate] enabled margin_db`, `[cleanup] fillers.<lang> glossary`,

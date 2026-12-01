@@ -1,4 +1,4 @@
-"""Bundle ``ata/1``: uma pasta por reunião. Contrato completo em docs/CONTRATO.md §1.
+"""Bundle ``arckhe-ata/1``: uma pasta por reunião. Contrato completo em docs/CONTRATO.md §1.
 
 Escrita atômica, leitura estrita (tipo errado -> BundleError com o caminho do campo), relógio do bundle =
 ``min(start_epoch)``. Os derivados (words, turns, summary, note) são recriáveis a partir de áudio + meta.
@@ -18,7 +18,7 @@ from typing import Any
 
 from .types import TRACKS, Turn, Word
 
-SCHEMA = "ata/1"
+SCHEMA = "arckhe-ata/1"
 META_FILE = "meta.json"
 STOP_FILE = "STOP"
 DAMAGE_REASONS = ("far_missing", "mic_missing", "far_silent", "mic_silent", "start_unmeasured",

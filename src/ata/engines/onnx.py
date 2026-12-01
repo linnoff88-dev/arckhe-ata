@@ -2,7 +2,7 @@
 
 Pacotes do extra ``onnx`` importados só quando o motor é escolhido; ausentes -> ``EngineMissing`` com a
 linha de instalação. Modelos do sherpa-onnx (segmentação pyannote 3.0 + embedding WeSpeaker) vêm do
-manifesto ``ata/data/models.toml`` e ficam em ``paths.models`` (``ata engine install --onnx``). O modelo do
+manifesto ``arckhe-ata/darckhe-ata/models.toml`` e ficam em ``paths.models`` (``ata engine install --onnx``). O modelo do
 onnx-asr é baixado do Hugging Face Hub pelo próprio onnx-asr na primeira execução.
 
 Suposições sobre as APIs (README do onnx-asr 0.12 e exemplos do sherpa-onnx 1.13):

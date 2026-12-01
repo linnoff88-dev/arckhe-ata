@@ -13,7 +13,7 @@ Contrato (docs/INTERFACES.md §A):
   PID morto, zumbi ou reutilizado por outro programa = estado velho: o bundle é recuperado (cabeçalhos WAV
   consertados, ``recorder_killed``) e o estado é limpo.
 - Já gravando / nada gravando -> AlreadyRecording / NothingRecording (CLI sai com 3).
-- O supervisor escreve ``meta.json`` (schema ata/1) no início e no fim, e ``recorder.log`` (sem texto de reunião).
+- O supervisor escreve ``meta.json`` (schema arckhe-ata/1) no início e no fim, e ``recorder.log`` (sem texto de reunião).
 """
 
 from __future__ import annotations

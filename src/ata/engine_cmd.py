@@ -1,7 +1,7 @@
 """Comando ``ata engine``: instala, liga, desliga e mostra o sidecar NeMo-Speech.cpp (``nemo-speech serve``).
 
 * ``engine install [--backend auto|cuda13|cuda12|cpu|metal|vulkan] [--dry-run] [--onnx] [--allow-unverified]``
-  baixa o archive do release e os modelos do manifesto ``ata/data/models.toml`` para ``paths.models``, com
+  baixa o archive do release e os modelos do manifesto ``arckhe-ata/darckhe-ata/models.toml`` para ``paths.models``, com
   arquivo temporário ``.part`` (retomável via HTTP Range) e verificação sha256. Item com sha256 vazio é
   recusado sem ``--allow-unverified``.
 * ``engine start [--foreground]``: no Linux, sob ``systemd-run --user --scope -p MemoryMax=<engine.memory_max>``

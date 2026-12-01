@@ -1,4 +1,4 @@
-"""Importa um arquivo de áudio/vídeo como bundle ``ata/1`` só com a faixa far (16 kHz mono PCM16).
+"""Importa um arquivo de áudio/vídeo como bundle ``arckhe-ata/1`` só com a faixa far (16 kHz mono PCM16).
 
 WAV é lido direto (``audio.read_any_wav``); qualquer outro formato passa pelo ``ffmpeg`` (subprocesso local).
 """

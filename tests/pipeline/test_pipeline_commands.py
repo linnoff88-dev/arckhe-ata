@@ -46,7 +46,7 @@ def test_dry_run_ata_lists_damage(meeting, config, capsys):
     (meeting / "mic.wav").unlink()
     assert cli(config, "process", "--dry-run", meeting.name) == 0
     out = capsys.readouterr().out
-    assert out.startswith("bundle ata/1 lido: 2 tracks, offsets=") and "danos: mic_missing" in out
+    assert out.startswith("bundle arckhe-ata/1 lido: 2 tracks, offsets=") and "danos: mic_missing" in out
     assert not (meeting / "words.json").exists()
 
 

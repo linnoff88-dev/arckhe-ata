@@ -70,7 +70,7 @@ def test_start_status_stop_roundtrip(config, fake_capture, pipeline_stub):
     assert meta.tracks["far"].samples > 0 and meta.tracks["mic"].start_measured
     assert bundle.damage_report(meta, bdir) == []
     assert not (bdir / "STOP").exists() and (bdir / "recorder.log").is_file()
-    assert json.loads((bdir / "meta.json").read_text())["schema"] == "ata/1"
+    assert json.loads((bdir / "meta.json").read_text())["schema"] == "arckhe-ata/1"
     assert recorder.status(config)["phase"] == "idle" and recorder.read_state(config) is None
 
 

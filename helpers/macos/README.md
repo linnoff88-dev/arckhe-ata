@@ -2,7 +2,7 @@
 
 Grava o áudio do sistema (as outras pessoas da call) por um **Core Audio process tap** (macOS 14.2+) e o
 microfone pelo `AVAudioEngine`, em `far.wav` e `mic.wav` (16 kHz, mono, PCM16). Fala com o Ata por eventos
-JSON, um por linha, no stdout. O contrato está no topo de `AtaAudio.swift` e em `src/ata/capture/macos.py`.
+JSON, um por linha, no stdout. O contrato está no topo de `AtaAudio.swift` e em `src/arckhe-ata/capture/macos.py`.
 
 ## Compilar
 
@@ -22,7 +22,7 @@ Depois ponha o binário no PATH (por exemplo `~/.local/bin/ata-audio`) ou aponte
 
 ```sh
 export ATA_AUDIO_HELPER=~/caminho/ata-audio
-# ou no ~/.config/ata/config.toml:
+# ou no ~/.config/arckhe-ata/config.toml:
 # [audio]
 # macos_helper = "~/caminho/ata-audio"
 ```

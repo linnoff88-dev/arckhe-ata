@@ -1,4 +1,4 @@
-"""Configuração do Ata: TOML em ~/.config/ata/config.toml (ou $ATA_CONFIG), mesclado sobre DEFAULTS.
+"""Configuração do Ata: TOML em ~/.config/arckhe-ata/config.toml (ou $ATA_CONFIG), mesclado sobre DEFAULTS.
 
 Uso: ``cfg = load_config(); cfg.get("summary.provider"); cfg.path("paths.notes")``.
 """
@@ -15,7 +15,7 @@ DEFAULTS: dict[str, dict[str, Any]] = {
     "paths": {
         "recordings": "~/Ata/gravacoes",
         "notes": "~/Ata/notas",
-        "models": "~/.cache/ata/models",
+        "models": "~/.cache/arckhe-ata/models",
         "cache": "~/.cache/ata",
     },
     "language": {"default": "pt-BR"},
@@ -27,7 +27,7 @@ DEFAULTS: dict[str, dict[str, Any]] = {
     },
     "diarization": {"engine": "nemo", "fallback": "onnx", "max_speakers": 0, "mic_speakers": 1},
     "gate": {"enabled": True, "margin_db": 3.0},
-    "cleanup": {"glossary": "~/.config/ata/glossario.txt", "extra_fillers": []},
+    "cleanup": {"glossary": "~/.config/arckhe-ata/glossario.txt", "extra_fillers": []},
     "summary": {
         "provider": "ollama",
         "ollama_model": "qwen3.6:35b-a3b",

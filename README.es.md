@@ -1,18 +1,18 @@
 # Ata — notas de reunión que no salen de tu máquina
 
-[![Ata: tu reunión en acta](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/ata/guia/es/)
+[![Ata: tu reunión en acta](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ata/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/ata/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-ata/guia/es/**
 
 ---
 
 **Ata** graba tu reunión en **dos pistas**: lo que escuchas (Meet, Zoom, Teams, YouTube) y lo que dices. Después transcribe en tu máquina, en **español, portugués o inglés**, y entrega una nota en Markdown con cada intervención marcada por persona. También genera resumen, decisiones y acciones con responsable. No entra ningún bot a la llamada, no necesita cuenta y el audio nunca sale del computador.
 
-- **Licencia:** MIT. Proyecto abierto de ARCKHé AI.
+- **Licencia:** MIT. Proyecto abierto de ARCKHÉ AI.
 - **Inspiración:** las ideas de [CrunchLog](https://www.skool.com/aiautomationsbyjack), de Christian Landsteiner (dos pistas, "el micrófono eres tú", la grabación como fuente de verdad). Ata es una **implementación independiente**: no se usó ninguna línea de código de CrunchLog.
 - **Estado:** 0.1.0. Todas las fases están implementadas y probadas con motores simulados. Los motores reales (NeMo-Speech.cpp en la GPU, onnx en la CPU, Ollama) están implementados, pero **aún no se midieron en esta versión** (ver [Estado y límites](#estado-y-límites)).
 
@@ -42,7 +42,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh                      # Linux/mac
 # powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"   # Windows
 
 # 2. Ata (con MCP, modo en vivo y motor CPU)
-git clone https://github.com/linnoff88-dev/ata && cd ata
+git clone https://github.com/linnoff88-dev/arckhe-ata && cd ata
 uv tool install --python 3.12 ".[mcp,live,onnx]"
 
 # 3. Configurar (idioma, carpetas, resumen)
@@ -90,7 +90,7 @@ Atajo de teclado: asigna `ata toggle` a una tecla (GNOME/KDE, PowerToys/AutoHotk
 ```
 tecla / dashboard / MCP
    │
-   ▼  grabación (PipeWire · WASAPI · helper macOS) → carpeta de la reunión (bundle ata/1)
+   ▼  grabación (PipeWire · WASAPI · helper macOS) → carpeta de la reunión (bundle arckhe-ata/1)
 far.wav (lo que escuchas) + mic.wav (tú) + meta.json (reloj, idioma, motores)
    │
    ▼  ata process (todo local)
@@ -114,7 +114,7 @@ Ningún módulo llama a una API de pago. Los logs y errores nunca contienen text
 ## Estado y límites
 
 - **Pruebas:** suite con más de 400 pruebas, sin red y sin modelos (motores simulados). La grabación real por PipeWire se probó en Linux.
-- **Aún no medido en esta versión:** rendimiento y calidad de los motores reales (NeMo-Speech.cpp, onnx, Ollama). La API de NeMo-Speech.cpp sigue lo documentado en `src/ata/engines/nemo.py`. Los hashes de verificación de las descargas están vacíos en `src/ata/data/models.toml`, por eso la instalación exige `--allow-unverified`.
+- **Aún no medido en esta versión:** rendimiento y calidad de los motores reales (NeMo-Speech.cpp, onnx, Ollama). La API de NeMo-Speech.cpp sigue lo documentado en `src/arckhe-ata/engines/nemo.py`. Los hashes de verificación de las descargas están vacíos en `src/arckhe-ata/darckhe-ata/models.toml`, por eso la instalación exige `--allow-unverified`.
 - **macOS:** el helper Swift existe en código fuente; aún no se compiló ni se probó.
 - **Windows:** captura implementada; no probada en una máquina real en esta versión.
 
@@ -128,4 +128,4 @@ uv run pytest -q -m linux_audio        # grabación real vía PipeWire
 
 ## Créditos
 
-Inspirado en las ideas de CrunchLog (Christian Landsteiner). Modelos: NVIDIA Parakeet / Nemotron (NeMo-Speech.cpp), pyannote y WeSpeaker vía sherpa-onnx, Ollama. Investigación y propuesta de arquitectura: `docs/` y el proyecto `crunchlog` de ARCKHé AI.
+Inspirado en las ideas de CrunchLog (Christian Landsteiner). Modelos: NVIDIA Parakeet / Nemotron (NeMo-Speech.cpp), pyannote y WeSpeaker vía sherpa-onnx, Ollama. Investigación y propuesta de arquitectura: `docs/` y el proyecto `crunchlog` de ARCKHÉ AI.

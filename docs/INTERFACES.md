@@ -1,6 +1,6 @@
 # Interfaces entre módulos (para construção em paralelo)
 
-Cada módulo de comando expõe `add_parser(sub)` e registra `func=<fn>(args, config) -> int` (ver `ata/cli.py`,
+Cada módulo de comando expõe `add_parser(sub)` e registra `func=<fn>(args, config) -> int` (ver `arckhe-ata/cli.py`,
 `COMMAND_MODULES`). Códigos de saída em CONTRATO §6. Mensagens ao usuário em pt-BR. Nada de texto de reunião
 em logs. Tudo testável com `ATA_ENGINES=fake` (o `tests/conftest.py` já força isso e isola HOME/config).
 
@@ -39,7 +39,7 @@ Núcleo pronto (não reescrever; pode acrescentar funções pequenas se faltar a
 - `ata.compat.crunchlog.meta_from_crunchlog(d) -> BundleMeta` (lê `bundle_version: 2`: tracks far/mic com
   `start_epoch`, `sample_rate`, `samples`, `silent`; idioma "en"; `source_schema="crunchlog/2"`).
 - Comandos: `process <alvo> [--lang] [--speakers N] [--dry-run] [--no-summary]` (dry-run imprime
-  `bundle crunchlog/2 lido: 2 tracks, offsets=...` ou `bundle ata/1 lido: ...`), `import <arquivo> [--lang] [--title]`
+  `bundle crunchlog/2 lido: 2 tracks, offsets=...` ou `bundle arckhe-ata/1 lido: ...`), `import <arquivo> [--lang] [--title]`
   (wav direto; outros via ffmpeg; vira só far), `export <alvo> --format srt|vtt|txt|json|md|csv [--out]`,
   `rerender <alvo>`, `speakers <alvo> ["Pessoa 2=Ana" ...]` -> todos em `ata.pipeline.commands`.
 
@@ -55,7 +55,7 @@ Núcleo pronto (não reescrever; pode acrescentar funções pequenas se faltar a
   timeout; binário injetável para teste (`fake-claude` script). Nunca API.
 - `ata.engine_cmd`: `engine install [--backend auto|cuda13|cuda12|cpu|metal|vulkan] [--dry-run]`, `engine start|stop|status`
   (start via `systemd-run --user --scope -p MemoryMax=` no Linux; PID em `<cache>/engine.json`). Install baixa o
-  release do NeMo-Speech.cpp e modelos com sha256 de um manifesto `ata/data/models.toml`; `--dry-run` só imprime.
+  release do NeMo-Speech.cpp e modelos com sha256 de um manifesto `arckhe-ata/darckhe-ata/models.toml`; `--dry-run` só imprime.
 - `ata.doctor`: comando `doctor [--json] [--skip-benchmark]` (plataforma, PipeWire/pw-record, config, pastas,
   sidecar, onnx, GPU `nvidia-smi`, ollama, claude/codex no PATH, ffmpeg, disco) e `privacy [<bundle>]`.
 - `ata.bench`: `bench asr|diar|summary --set <pasta com wav+txt/rttm> --engines a,b` -> WER (implementação própria
@@ -90,7 +90,7 @@ Núcleo pronto (não reescrever; pode acrescentar funções pequenas se faltar a
   rename_speakers, export, reindex, doctor. Implementação com SDK `mcp` (FastMCP) se instalado; o teste usa stdio.
 - `ata.dashboard`: comando `dashboard [--port] [--no-browser]`, servidor `http.server` em 127.0.0.1, token na
   1ª visita (cookie), API JSON (`/api/meetings`, `/api/meetings/<id>`, `/api/status`, `/api/record/start|stop`,
-  `/api/search?q=`, `/api/speakers` POST, `/api/events` SSE), página única em `ata/dashboard/static/` (PT/EN/ES).
+  `/api/search?q=`, `/api/speakers` POST, `/api/events` SSE), página única em `arckhe-ata/dashboard/static/` (PT/EN/ES).
 - `ata.live`: comando `live start|tail|stop` — lê `far.wav`/`mic.wav` crescendo no bundle em gravação, manda PCM
   ao `StreamingAsr`, grava `live/turns.jsonl`, marca itens `(qN)` da cola em `live/prep.json`.
 - `ata.demo`: comando `demo [--lang pt-BR|en|es] [--no-tts] [--no-process]`. Roteiros PRÓPRIOS nos 3 idiomas

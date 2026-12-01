@@ -38,7 +38,7 @@ def build_parser() -> argparse.ArgumentParser:
         description="Ata: notas de reunião local-first. Grava em duas faixas, transcreve na sua máquina "
                     "(pt-BR, en, es) e escreve uma nota com cada fala por pessoa.")
     parser.add_argument("--version", action="version", version=f"ata {__version__}")
-    parser.add_argument("--config", help="arquivo de config (padrão: $ATA_CONFIG ou ~/.config/ata/config.toml)")
+    parser.add_argument("--config", help="arquivo de config (padrão: $ATA_CONFIG ou ~/.config/arckhe-ata/config.toml)")
     sub = parser.add_subparsers(dest="command", metavar="comando")
     for name in COMMAND_MODULES:
         importlib.import_module(name).add_parser(sub)

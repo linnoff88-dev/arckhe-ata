@@ -36,5 +36,5 @@ def config(tmp_path):
 
 @pytest.fixture
 def meeting(config) -> Path:
-    """Bundle ata/1 sintético em pt-BR (Eu + 2 pessoas no far, vazamento -18 dB)."""
+    """Bundle arckhe-ata/1 sintético em pt-BR (Eu + 2 pessoas no far, vazamento -18 dB)."""
     return synth_meeting(config.recordings, DEFAULT_LINES_PT, title="lançamento beta")
