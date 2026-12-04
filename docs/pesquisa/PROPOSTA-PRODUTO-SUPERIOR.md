@@ -1,6 +1,6 @@
 # Proposta: um notetaker local-first superior ao CrunchLog
 
-Data: 05/10/2026. Base: [PESQUISA-ESTADO-DA-ARTE.md](PESQUISA-ESTADO-DA-ARTE.md) (componentes) e [ANALISE-CRUNCHLOG.md](ANALISE-CRUNCHLOG.md) (o que o CrunchLog faz e onde para). Host principal: spark-922b (NVIDIA GB10, aarch64, Ubuntu 24.04, PipeWire, 128 GB unificados). Projeto ARCKHÉ AI: aberto, gratuito, educacional.
+Data: 05/10/2026. Base: [PESQUISA-ESTADO-DA-ARTE.md](PESQUISA-ESTADO-DA-ARTE.md) (componentes) e [https://linnoff88-dev.github.io/arckhe-ata/](https://linnoff88-dev.github.io/arckhe-ata/) (o que o CrunchLog faz e onde para). Host principal: spark-922b (NVIDIA GB10, aarch64, Ubuntu 24.04, PipeWire, 128 GB unificados). Projeto ARCKHÉ AI: aberto, gratuito, educacional.
 
 ---
 

@@ -1,6 +1,6 @@
 # Ata — notas de reunión que no salen de tu máquina
 
-[![Ata: tu reunión en acta](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ata/guia/es/)
+[![Ata: tu reunión en acta](https://linnoff88-dev.github.io/arckhe-ata/guia/)](https://linnoff88-dev.github.io/arckhe-ata/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
